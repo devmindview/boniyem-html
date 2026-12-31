@@ -1,5 +1,6 @@
-/* Aurelia Events & Fine Catering - custom layer (merlot / oyster / brass) + motion system */
-:root{--merlot:#2a0e18;--claret:#5a1b2e;--oyster:#ece7df;--linen:#f6f3ee;--brass:#b8975a;--brass2:#d4b985;--brass-dark:#85692f;--ink:#1b1416;--ease:cubic-bezier(.2,.7,.2,1);--ease-io:cubic-bezier(.77,0,.18,1)}
+/* Boniyem Events & Fine Catering - custom layer (merlot / oyster / brass) + motion system */
+/* :root{--merlot:#2a0e18;--claret:#5a1b2e;--oyster:#ece7df;--linen:#f6f3ee;--brass:#b8975a;--brass2:#d4b985;--brass-dark:#85692f;--ink:#1b1416;--ease:cubic-bezier(.2,.7,.2,1);--ease-io:cubic-bezier(.77,0,.18,1)} */
+:root{--merlot:#2f013e;--claret:#420058;--oyster:#ece7df;--linen:#f6f3ee;--brass:#b8975a;--brass2:#d4b985;--brass-dark:#470752;--ink:#23002f;--ease:cubic-bezier(.2,.7,.2,1);--ease-io:cubic-bezier(.77,0,.18,1)}
 html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 body{background:var(--linen);color:var(--ink);font-family:'Inter',system-ui,sans-serif;font-weight:400;font-size:1.0625rem;line-height:1.7;-webkit-font-smoothing:antialiased;animation:pagein .7s ease both}body.no-scroll{overflow:hidden}
 @keyframes pagein{from{opacity:0}to{opacity:1}}
@@ -25,7 +26,7 @@ html.has-intro #intro{display:grid;animation:introfail 0s 5s forwards}
    HEADER
    ===================================================================== */
 .hdr{transition:background .3s ease,border-color .3s ease,transform .45s var(--ease);border-bottom:1px solid transparent}
-.hdr.scrolled{background:rgba(42,14,24,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-color:rgba(184,151,90,.3)}
+.hdr.scrolled{background:#2f013e;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-color:rgba(184,151,90,.3)}
 .hdr.hide{transform:translateY(-100%)}
 .navlink{position:relative;color:rgba(236,231,223,.8);font-size:.95rem;letter-spacing:.02em;transition:color .2s}
 .navlink:hover,.navlink[aria-current="page"]{color:#fff}
@@ -37,7 +38,7 @@ html.has-intro #intro{display:grid;animation:introfail 0s 5s forwards}
 [aria-expanded="true"] .burger i:nth-child(1){top:5px;transform:rotate(45deg)}
 [aria-expanded="true"] .burger i:nth-child(2){top:5px;transform:rotate(-45deg)}
 @media (max-width:1023px){
-  .nav-panel{position:absolute;top:100%;left:0;right:0;background:rgba(42,14,24,.98);border-top:1px solid rgba(184,151,90,.3);padding:8px 20px 22px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:.25s}
+  .nav-panel{position:absolute;top:100%;left:0;right:0;background:#2f013e;border-top:1px solid rgba(184,151,90,.3);padding:8px 20px 22px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:.25s}
   .nav-panel.open{opacity:1;visibility:visible;transform:none}
   .nav-panel ul{flex-direction:column;align-items:stretch}
   .nav-panel .navlink{display:block;padding:14px 2px;border-bottom:1px solid rgba(255,255,255,.1);font-size:1.05rem}
@@ -85,10 +86,10 @@ html.has-intro #intro{display:grid;animation:introfail 0s 5s forwards}
 .pimg{position:relative;overflow:hidden;background:var(--claret);color:rgba(236,231,223,.85)}
 .pimg .par{position:absolute;left:0;right:0;top:-6%;bottom:-6%;transform:translate3d(0,var(--py,0px),0);will-change:transform}
 .pimg .ph{position:absolute;inset:0;background-size:cover;background-position:center}
-.pimg .ph::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 20% 10%,rgba(212,185,133,.28),transparent 55%),linear-gradient(160deg,#5a1b2e 0%,#3a1020 55%,#2a0e18 100%)}
-.pimg .ph.t2::before{background:radial-gradient(110% 90% at 80% 15%,rgba(236,231,223,.2),transparent 55%),linear-gradient(200deg,#6b2a3d 0%,#431627 60%,#2a0e18 100%)}
-.pimg .ph.t3::before{background:radial-gradient(100% 80% at 30% 90%,rgba(184,151,90,.3),transparent 55%),linear-gradient(140deg,#3b2a3f 0%,#2c1a2e 60%,#220e19 100%)}
-.pimg .ph.t4::before{background:radial-gradient(110% 90% at 70% 80%,rgba(236,231,223,.18),transparent 55%),linear-gradient(170deg,#7a3a47 0%,#4d1a2b 60%,#2a0e18 100%)}
+.pimg .ph::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 20% 10%,rgba(212,185,133,.28),transparent 55%),linear-gradient(160deg,#5b0279 0%,#420058 55%,#2f013e 100%)}
+.pimg .ph.t2::before{background:radial-gradient(110% 90% at 80% 15%,rgba(236,231,223,.2),transparent 55%),linear-gradient(200deg,#6b2085 0%,#490d60 60%,#2f013e 100%)}
+.pimg .ph.t3::before{background:radial-gradient(100% 80% at 30% 90%,rgba(184,151,90,.3),transparent 55%),linear-gradient(140deg,#493052 0%,#351440 60%,#23002f 100%)}
+.pimg .ph.t4::before{background:radial-gradient(110% 90% at 70% 80%,rgba(236,231,223,.18),transparent 55%),linear-gradient(170deg,#7a3292 0%,#520d68 60%,#2f013e 100%)}
 .pimg::after{content:"";position:absolute;inset:14px;border:1px solid rgba(236,231,223,.28);pointer-events:none;z-index:2}
 .pimg>span{position:absolute;left:26px;right:26px;bottom:24px;z-index:3;font-size:.82rem;line-height:1.4;letter-spacing:.02em}
 .pimg.has-img::after,.pimg.has-img>span{display:none}
@@ -109,8 +110,15 @@ html.has-intro #intro{display:grid;animation:introfail 0s 5s forwards}
 /* =====================================================================
    HERO
    ===================================================================== */
-.hero{position:relative;isolation:isolate;overflow:hidden;overflow:clip;background:radial-gradient(900px 600px at 85% 15%,#4a1829 0,transparent 65%),var(--merlot)}
-.hero::before{content:"";position:absolute;inset:-25%;z-index:-1;pointer-events:none;background:radial-gradient(38% 34% at 75% 25%,rgba(184,151,90,.16),transparent 70%),radial-gradient(45% 40% at 15% 85%,rgba(120,36,60,.5),transparent 70%);animation:drift 24s ease-in-out infinite alternate}
+/* .hero{position:relative;isolation:isolate;overflow:hidden;overflow:clip;background:radial-gradient(900px 600px at 85% 15%,#5b0279 0,transparent 65%),var(--merlot)} */
+.hero{position:relative;isolation:isolate;overflow:hidden;overflow:clip;background: radial-gradient(
+    900px 600px at 85% 15%,
+    rgba(91, 2, 121, 0.8) 0%,
+    rgba(91, 2, 121, 0.4) 35%,
+    rgba(91, 2, 121, 0.1) 65%,
+    transparent 100%
+), var(--merlot);}
+.hero::before{content:"";position:absolute;inset:-25%;z-index:-1;pointer-events:none;background:radial-gradient(38% 34% at 75% 25%,rgba(184,151,90,.16),transparent 70%),radial-gradient(45% 40% at 15% 85%,rgba(113, 12, 134, 0.5),transparent 70%);animation:drift 24s ease-in-out infinite alternate}
 @keyframes drift{from{transform:translate3d(-3%,-2%,0) rotate(0)}to{transform:translate3d(3%,3%,0) rotate(6deg)}}
 .badge{position:absolute;z-index:5;color:var(--brass2);animation:spin 26s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
